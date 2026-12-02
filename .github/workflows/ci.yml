@@ -1,0 +1,36 @@
+name: CI — TaxFunc DB Curator
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Run pytest unit and integration suite
+        run: pytest -v
+
+      - name: Run end-to-end v1.0 -> v2.0 CLI curation smoke test
+        run: |
+          taxfunc-curator run-demo --repo-root .
+          taxfunc-curator query --db data/releases/v2.0/taxfunc_v2.0.sqlite --term "Lactobacillus plantarum"

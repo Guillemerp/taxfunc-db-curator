@@ -1,0 +1,22 @@
+taxon_name	match_rank	source_db	trait_code	trait_name	category	kegg_module
+Oenococcus oeni	species	WineFuncDB/KEGG	MLF	Malolactic fermentation	wine_fermentation	M00001
+Lactobacillus plantarum	species	WineFuncDB/FAPROTAX	MLF_BIOPROT	Malolactic fermentation & bacteriocin bioprotection	wine_bioprotection	M00001
+Lactobacillus casei	species	FAPROTAX	FERM_LACTIC	Lactic acid fermentation	food_fermentation	M00001
+Acetobacter aceti	species	FAPROTAX/KEGG	SPOIL_ACETIC	Ethanol oxidation to acetic acid (volatile acidity)	wine_spoilage	M00009
+Saccharomyces cerevisiae	species	FUNGuild/KEGG	ALC_FERM	Primary alcoholic fermentation (Crabtree-positive)	wine_fermentation	M00001
+Hanseniaspora uvarum	species	FUNGuild/WineFuncDB	EARLY_FERM_AROMA	Early must colonization & acetate ester synthesis	wine_fermentation	M00001
+Dekkera bruxellensis	species	FUNGuild/WineFuncDB	SPOIL_PHENOL	Volatile phenol spoilage (4-ethylphenol / 4-ethylguaiacol)	wine_spoilage	M00551
+Aspergillus carbonarius	species	FUNGuild	MYCOTOXIN_OTA	Ochratoxin A mycotoxin producer (grape/must hazard)	food_safety_hazard	M00778
+Rhizobium leguminosarum	species	FAPROTAX/KEGG	N_FIX_SYMB	Symbiotic biological nitrogen fixation	soil_nutrient_cycling	M00175
+Bradyrhizobium japonicum	species	FAPROTAX/KEGG	N_FIX_SYMB	Symbiotic biological nitrogen fixation	soil_nutrient_cycling	M00175
+Pseudomonas fluorescens	species	FAPROTAX	PGPB_BIOCONTROL	Siderophore biocontrol & phosphate solubilization (PGPB)	soil_pgpb	M00222
+Bacillus subtilis	species	FAPROTAX	BIOCONTROL_LIPOP	Antifungal lipopeptide biocontrol & PGPB	soil_biocontrol	M00120
+Streptomyces griseus	species	FAPROTAX	SAPRO_BIOCONTROL	Chitinolytic organic matter degradation & biocontrol	soil_biocontrol	M00081
+Agrobacterium tumefaciens	species	FAPROTAX	PATHOGEN_GALL	Plant pathogen (crown gall tumor induction in grapevine)	plant_pathogen	M00660
+Xanthomonas campestris	species	FAPROTAX	PATHOGEN_BLIGHT	Plant pathogen (bacterial leaf spot / black rot)	plant_pathogen	M00660
+Beauveria bassiana	species	FUNGuild	ENTOMOPATH_BIOC	Entomopathogenic fungal biocontrol agent	soil_biocontrol	M00081
+Botryotinia fuckeliana	species	FUNGuild	PATHOGEN_BOTRYTIS	Necrotrophic plant pathogen (grey mold in grape & fruit)	plant_pathogen	M00549
+Fusarium oxysporum	species	FUNGuild	PATHOGEN_WILT	Soilborne vascular wilt plant pathogen	plant_pathogen	M00549
+Pseudomonas	genus	FAPROTAX	PGPB_GENUS_FALLBACK	General rhizosphere versatility / potential PGPB	soil_pgpb	M00222
+Bacillus	genus	FAPROTAX	SPORE_SOIL_FALLBACK	Spore-forming soil heterotroph / biocontrol candidate	soil_biocontrol	M00120
+Saccharomyces	genus	FUNGuild	FERM_YEAST_FALLBACK	Fermentative saccharomycete yeast	wine_fermentation	M00001

@@ -1,0 +1,38 @@
+taxon_name	match_rank	source_db	trait_code	trait_name	category	kegg_module
+Oenococcus oeni	species	WineFuncDB/KEGG	MLF	Malolactic fermentation	wine_fermentation	M00001
+Lactiplantibacillus plantarum	species	WineFuncDB/FAPROTAX	MLF_BIOPROT	Malolactic fermentation & bacteriocin bioprotection	wine_bioprotection	M00001
+Lacticaseibacillus casei	species	FAPROTAX	FERM_LACTIC	Lactic acid fermentation	food_fermentation	M00001
+Limosilactobacillus fermentum	species	FAPROTAX	FERM_HETERO	Heterofermentative lactic fermentation	food_fermentation	M00004
+Levilactobacillus brevis	species	WineFuncDB	SPOIL_LAB	Biogenic amine & volatile acidity risk (LAB)	wine_spoilage	M00004
+Pediococcus damnosus	species	WineFuncDB	SPOIL_ROPINESS	Exopolysaccharide ropiness & diacetyl spoilage	wine_spoilage	M00549
+Acetobacter aceti	species	FAPROTAX/KEGG	SPOIL_ACETIC	Ethanol oxidation to acetic acid (volatile acidity)	wine_spoilage	M00009
+Gluconobacter oxydans	species	FAPROTAX	SPOIL_GLUCONIC	Sugar oxidation to gluconic acid in grape must	wine_spoilage	M00004
+Saccharomyces cerevisiae	species	FUNGuild/KEGG	ALC_FERM	Primary alcoholic fermentation (Crabtree-positive)	wine_fermentation	M00001
+Hanseniaspora uvarum	species	FUNGuild/WineFuncDB	EARLY_FERM_AROMA	Early must colonization & acetate ester synthesis	wine_fermentation	M00001
+Metschnikowia pulcherrima	species	FUNGuild/WineFuncDB	BIOPROT_PULCH	Non-sulfite bioprotection (pulcherrimin iron chelation)	wine_bioprotection	M00122
+Lachancea thermotolerans	species	FUNGuild/WineFuncDB	BIOACID_LACTIC	Wine bio-acidification via L-lactic acid production	wine_bioprotection	M00001
+Torulaspora delbrueckii	species	FUNGuild/WineFuncDB	AROMA_LOW_VA	Aroma enhancement & low volatile acidity co-fermentation	wine_fermentation	M00001
+Starmerella bacillaris	species	FUNGuild/WineFuncDB	FRUCTOPHILIC_GLYC	Fructophilic fermentation & high glycerol synthesis	wine_fermentation	M00001
+Pichia kluyveri	species	FUNGuild/WineFuncDB	THIOL_AROMA	Varietal thiol release & aromatic fermentation	wine_fermentation	M00021
+Brettanomyces bruxellensis	species	FUNGuild/WineFuncDB	SPOIL_PHENOL	Volatile phenol spoilage (4-ethylphenol / 4-ethylguaiacol)	wine_spoilage	M00551
+Aspergillus carbonarius	species	FUNGuild	MYCOTOXIN_OTA	Ochratoxin A mycotoxin producer (grape/must hazard)	food_safety_hazard	M00778
+Rhizobium leguminosarum	species	FAPROTAX/KEGG	N_FIX_SYMB	Symbiotic biological nitrogen fixation	soil_nutrient_cycling	M00175
+Bradyrhizobium japonicum	species	FAPROTAX/KEGG	N_FIX_SYMB	Symbiotic biological nitrogen fixation	soil_nutrient_cycling	M00175
+Azospirillum brasilense	species	FAPROTAX/KEGG	N_FIX_PGPB	Free-living nitrogen fixation & auxin PGPB	soil_pgpb	M00175
+Nitrosomonas europaea	species	FAPROTAX/KEGG	NITRIFICATION	Ammonia oxidation (aerobic nitrification)	soil_nutrient_cycling	M00528
+Pseudomonas fluorescens	species	FAPROTAX	PGPB_BIOCONTROL	Siderophore biocontrol & phosphate solubilization (PGPB)	soil_pgpb	M00222
+Pseudomonas putida	species	FAPROTAX	PGPB_RHIZO	Rhizosphere colonization & aromatic degradation (PGPB)	soil_pgpb	M00568
+Stutzerimonas stutzeri	species	FAPROTAX/KEGG	DENITRIF_NFIX	Complete denitrification & diazotrophic soil cycling	soil_nutrient_cycling	M00529
+Bacillus subtilis	species	FAPROTAX	BIOCONTROL_LIPOP	Antifungal lipopeptide biocontrol & PGPB	soil_biocontrol	M00120
+Priestia megaterium	species	FAPROTAX	P_SOLUB_PGPB	Phosphate solubilization & vitamin B12 synthesis (PGPB)	soil_pgpb	M00122
+Streptomyces griseus	species	FAPROTAX	SAPRO_BIOCONTROL	Chitinolytic organic matter degradation & biocontrol	soil_biocontrol	M00081
+Agrobacterium tumefaciens	species	FAPROTAX	PATHOGEN_GALL	Plant pathogen (crown gall tumor induction in grapevine)	plant_pathogen	M00660
+Xanthomonas campestris	species	FAPROTAX	PATHOGEN_BLIGHT	Plant pathogen (bacterial leaf spot / black rot)	plant_pathogen	M00660
+Trichoderma harzianum	species	FUNGuild	BIOCONTROL_MYCOPAR	Mycoparasitic biocontrol & root colonization	soil_biocontrol	M00081
+Beauveria bassiana	species	FUNGuild	ENTOMOPATH_BIOC	Entomopathogenic fungal biocontrol agent	soil_biocontrol	M00081
+Botrytis cinerea	species	FUNGuild	PATHOGEN_BOTRYTIS	Necrotrophic plant pathogen (grey mold in grape & fruit)	plant_pathogen	M00549
+Fusarium oxysporum	species	FUNGuild	PATHOGEN_WILT	Soilborne vascular wilt plant pathogen	plant_pathogen	M00549
+Alternaria alternata	species	FUNGuild	PATHOGEN_POSTHARV	Foliar & postharvest spoilage plant pathogen	plant_pathogen	M00549
+Pseudomonas	genus	FAPROTAX	PGPB_GENUS_FALLBACK	General rhizosphere versatility / potential PGPB	soil_pgpb	M00222
+Bacillus	genus	FAPROTAX	SPORE_SOIL_FALLBACK	Spore-forming soil heterotroph / biocontrol candidate	soil_biocontrol	M00120
+Saccharomyces	genus	FUNGuild	FERM_YEAST_FALLBACK	Fermentative saccharomycete yeast	wine_fermentation	M00001

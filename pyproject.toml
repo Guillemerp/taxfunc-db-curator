@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taxfunc-db-curator"
+version = "0.1.0"
+description = "Reproducible CLI pipeline for curating, validating, version-auditing, and exporting taxonomic and functional microbiome reference databases (16S/ITS, SQLite, DADA2, QIIME2)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Guillermo Merchán Pancorbo", email = "guillermomerchanp@gmail.com" }
+]
+dependencies = [
+  "pandas>=2.0",
+  "matplotlib>=3.8",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+taxfunc-curator = "taxfunc_curator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

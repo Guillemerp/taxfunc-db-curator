@@ -1,0 +1,34 @@
+record_id	marker	ncbi_taxid	raw_taxonomy	source_db
+PX246268.1|16S	16S	1247	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Oenococcus; s__Oenococcus_oeni	SILVA_raw
+NR_117813.1|16S	16S	1590	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactobacillus; s__Lactobacillus_plantarum	SILVA_raw
+NR_118976.1|16S	16S	1582	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactobacillus; s__Lactobacillus_casei	SILVA_raw
+NR_118978.1|16S	16S	1613	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactobacillus; s__Lactobacillus_fermentum	SILVA_raw
+NR_044704.2|16S	16S	1580	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactobacillus; s__Lactobacillus_brevis	SILVA_raw
+NR_115654.1|16S	16S	51663	k__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Pediococcus; s__Pediococcus_damnosus	SILVA_raw
+NR_026121.1|16S	16S	435	k__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Acetobacterales; f__Acetobacteraceae; g__Acetobacter; s__Acetobacter_aceti	SILVA_raw
+NR_112534.1|16S	16S	442	k__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Acetobacterales; f__Acetobacteraceae; g__Gluconobacter; s__Gluconobacter_oxydans	SILVA_raw
+NR_118339.1|16S	16S	754774	k__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Rhizobiaceae; g__Rhizobium; s__Rhizobium_leguminosarum	SILVA_raw
+NR_112552.1|16S	16S	1037409	k__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Nitrobacteraceae; g__Bradyrhizobium; s__Bradyrhizobium_japonicum	SILVA_raw
+NR_115715.1|16S	16S	294	k__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas; s__Pseudomonas_fluorescens	SILVA_raw
+NR_114794.1|16S	16S	303	k__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas; s__Pseudomonas_putida	SILVA_raw
+NR_103934.2|16S	16S	96563	k__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas; s__Pseudomonas_stutzeri	SILVA_raw
+NR_102783.2|16S	16S	135461	k__Bacteria; p__Bacillota; c__Bacilli; o__Caryophanales; f__Bacillaceae; g__Bacillus; s__Bacillus_subtilis	SILVA_raw
+QB382509.1|16S	16S	1404	k__Bacteria; p__Bacillota; c__Bacilli; o__Caryophanales; f__Bacillaceae; g__Bacillus; s__Bacillus_megaterium	SILVA_raw
+NR_043351.1|16S	16S	1911	k__Bacteria; p__Actinomycetota; c__Actinomycetes; o__Kitasatosporales; f__Streptomycetaceae; g__Streptomyces; s__Streptomyces_griseus	SILVA_raw
+NR_174322.1|16S	16S	358	k__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Rhizobiaceae; g__Agrobacterium; s__Agrobacterium_tumefaciens	SILVA_raw
+NR_119219.1|16S	16S	339	k__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Lysobacterales; f__Lysobacteraceae; g__Xanthomonas; s__Xanthomonas_campestris	SILVA_raw
+NR_132221.1|ITS	ITS	559292	k__Fungi; p__Ascomycota; c__Saccharomycetes; o__Saccharomycetales; f__Saccharomycetaceae; g__Saccharomyces; s__Saccharomyces_cerevisiae	UNITE_raw
+PV094650.1|ITS	ITS	29833	k__Fungi; p__Ascomycota; c__Saccharomycetes; o__Saccharomycodales; f__Saccharomycodaceae; g__Hanseniaspora; s__Hanseniaspora_uvarum	UNITE_raw
+PZ544175.1|ITS	ITS	1247836	k__Fungi; p__Ascomycota; c__Dipodascomycetes; o__Dipodascales; f__Trichomonascaceae; g__Candida; s__Candida_zemplinina	UNITE_raw
+QB380022.1|ITS	ITS	36015	k__Fungi; p__Ascomycota; c__Pichiomycetes; o__Pichiales; f__Pichiaceae; g__Pichia; s__Pichia_kluyveri	UNITE_raw
+QB206964.1|ITS	ITS	5007	k__Fungi; p__Ascomycota; c__Pichiomycetes; o__Pichiales; f__Pichiaceae; g__Dekkera; s__Dekkera_bruxellensis	UNITE_raw
+QB387146.1|ITS	ITS	176275	k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Cordycipitaceae; g__Beauveria; s__Beauveria_bassiana	UNITE_raw
+PV138123.1|ITS	ITS	40559	k__Fungi; p__Ascomycota; c__Leotiomycetes; o__Helotiales; f__Sclerotiniaceae; g__Botryotinia; s__Botryotinia_fuckeliana	UNITE_raw
+QB387118.1|ITS	ITS	5507	k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Nectriaceae; g__Fusarium; s__Fusarium_oxysporum	UNITE_raw
+QB394352.1|ITS	ITS	5599	k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Pleosporaceae; g__Alternaria; s__Alternaria_alternata	UNITE_raw
+QB274250.1|ITS	ITS	40993	k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_carbonarius	UNITE_raw
+DUP_0001|16S	16S	1247	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Oenococcus;s__Oenococcus_oeni	SILVA_raw
+LOWQ_N_0002|ITS	ITS	4932	k__Fungi;p__Ascomycota;c__Saccharomycetes;o__Saccharomycetales;f__Saccharomycetaceae;g__Saccharomyces;s__Saccharomyces_cerevisiae	UNITE_raw
+SHORT_0003|16S	16S	1280	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Incertae_Sedis;g__unclassified;s__unclassified	SILVA_raw
+DUP_0004|ITS	ITS	559292	k__Fungi;p__Ascomycota;c__Saccharomycetes;o__Saccharomycetales;f__Saccharomycetaceae;g__Saccharomyces;s__Saccharomyces_cerevisiae	UNITE_raw
+BADCHAR_0005|16S	16S	1314	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__WrongFamily;g__Oenococcus;s__Oenococcus_oeni	SILVA_raw
